@@ -2,7 +2,7 @@ name: Login to Majsoul
 
 on:
   schedule:
-    - cron: '07 17 * * *'  # 17:07 UTC time (02:07 a.m. Korean time)
+    - cron: '11 1 * * *'  # 01:11 UTC time (00:00 a.m. Korean time)
   workflow_dispatch:
 
 jobs:
